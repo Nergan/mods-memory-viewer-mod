@@ -1,5 +1,7 @@
 # Mods Memory Viewer
 
+**[English](README.md)** · **[Русский](README.ru.md)**
+
 Client mod for Minecraft 1.21.1 and 26.3, Fabric and NeoForge. It shows how much of the JVM heap belongs to classes that live in each mod jar.
 
 This is an original mod. MemoryCatcher is All Rights Reserved and has no public source, so it is not ported or republished here.

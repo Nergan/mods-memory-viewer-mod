@@ -1,5 +1,7 @@
 # Mods Memory Viewer
 
+**[English](README.md)** · **[Русский](README.ru.md)**
+
 Клиентский мод для Minecraft 1.21.1 и 26.3, Fabric и NeoForge. Показывает, сколько кучи JVM приходится на классы из jar каждого мода.
 
 Это отдельный мод. У MemoryCatcher лицензия All Rights Reserved и нет публичного исходника, поэтому порт сюда не входит.
