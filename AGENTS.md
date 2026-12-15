@@ -1,4 +1,4 @@
-<!-- Копия. Источник: agent-rules/profiles/nergan/tree/minecraft/mods/mods-memory-viewer-mod/AGENTS.md. Правь источник, затем запусти `ws sync`. -->
+<!-- Копия. Источник: agent-profile/tree/minecraft/mods/mods-memory-viewer-mod/AGENTS.md. Правь источник, затем запусти `ws sync`. -->
 # Mods Memory Viewer
 
 Клиентский мод 1.21.1 и 26.3 для NeoForge и Fabric. 26.3 — отдельный Gradle-проект `versions/26.3`. Общие правила — `../AGENTS.md`.
@@ -19,6 +19,6 @@ Fabric: `environment: client`, точки входа `client` и `modmenu`. NeoF
 
 ## Craft Anything
 
-См. `agent-rules/profiles/nergan/skills/craft-anything/SKILL.md`.
+См. `agent-profile/skills/craft-anything/SKILL.md`.
 
 MemoryCatcher этим инструментом не открывать, не декомпилировать и не копировать: All Rights Reserved и нет публичного исходника. Замер — гистограмма классов JVM в этом коде. Deep выключен. Экран по-прежнему открывается только кнопкой Mods.
